@@ -22,5 +22,5 @@ class Coffee:
 
     # Method to tip for the coffee
     def tip(self):
-        print("This coffee is great, here's a tip!")
+        print("This coffee is great, here’s a tip!")
         self.price = self.price + 1  # tipping adds 1 to the price
